@@ -73,6 +73,14 @@ a {
   color: inherit;
 }
 
+a{
+  text-decoration: none;
+}
+
+ul,ol{
+  list-style: none;
+}
+
 @media (prefers-reduced-motion: reduce) {
   *,
   *::before,
